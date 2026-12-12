@@ -8,7 +8,7 @@
 -->
 
 <p align="center">
-  <img src="assets/profile-banner.webp" width="100%" alt="Gangadhararao Chandu — Full-stack engineer building Workbench, Flatfolio and CliDa" />
+  <img src="assets/header.svg" width="100%" alt="Gangadhararao Chandu — Full-stack engineer building Workbench, Flatfolio and CliDa" />
 </p>
 
 <h1 align="center">Hey, I'm Gangadhararao Chandu 👋</h1>
