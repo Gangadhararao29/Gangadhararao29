@@ -7,13 +7,9 @@
   The supplied ZIP includes the banner in that location.
 -->
 
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Gangadhararao Chandu — Full-stack engineer building Workbench, Flatfolio and CliDa" />
-</p>
+
 
 <h1 align="center">Hey, I'm Gangadhararao Chandu 👋</h1>
-
-<h3 align="center">Full-stack Engineer · Product Builder · Problem Solver</h3>
 
 <p align="center">
   <img
@@ -21,6 +17,12 @@
     alt="Animated introduction"
   />
 </p>
+
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Gangadhararao Chandu — Full-stack engineer building Workbench, Flatfolio and CliDa" />
+</p>
+
+
 
 <p align="center">
   <a href="https://github.com/Gangadhararao29">
@@ -222,12 +224,13 @@ YARP · API Gateways · Cloud Architecture
 
 ---
 
+
 ## 📈 GitHub Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Gangadhararao29&theme=react-dark&hide_border=true&area=true"
-    alt="GitHub contribution activity graph"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Gangadhararao29&theme=react-dark&hide_border=true&area=true"
+    alt="Gangadhararao's GitHub Activity Graph"
     width="100%"
   />
 </p>
